@@ -21,7 +21,7 @@
 
 <body>
     <h1>artist index</h1>
-    {{ $artists }}
+    {{-- {{ $artists }} --}}
 
     <table class="table table-striped">
         <thead>
