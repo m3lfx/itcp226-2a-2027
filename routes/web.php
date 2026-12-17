@@ -15,5 +15,8 @@ Route::post('artists', [ArtistController::class, 'store']);
 Route::get('artists/edit/{id}', [ArtistController::class, 'edit']);
 Route::post('artists/update/{id}', [ArtistController::class, 'update']);
 Route::get('artists/delete/{id}', [ArtistController::class, 'delete']);
+
+Route::get('/songs/{id}/restore',  [SongController::class, 'restore'])->name('songs.restore');
+
 Route::resource('albums', AlbumController::class);
 Route::resource('songs', SongController::class);

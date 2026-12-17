@@ -11,4 +11,5 @@ class Song extends Model
     /** @use HasFactory<\Database\Factories\SongFactory> */
     use HasFactory;
     use SoftDeletes;
+    protected $fillable = ['title', 'description', 'album_id'];
 }
